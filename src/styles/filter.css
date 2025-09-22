@@ -1,0 +1,6 @@
+.filter-bar { display: flex; gap: 10px; }
+.filter-input, .filter-bar select {
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}

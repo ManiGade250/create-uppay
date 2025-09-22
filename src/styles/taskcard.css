@@ -1,0 +1,15 @@
+.task-card {
+  background: #f9fafb;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.task-top { display: flex; justify-content: space-between; }
+.task-title { font-size: 14px; margin: 0; }
+.task-priority { font-size: 11px; color: #4338ca; }
+
+.task-desc { font-size: 12px; color: var(--muted); margin: 6px 0; }
+
+.task-bottom { display: flex; justify-content: space-between; font-size: 12px; }
+.btn-delete { border: none; background: none; color: red; cursor: pointer; }

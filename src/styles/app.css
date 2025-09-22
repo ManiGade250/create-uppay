@@ -1,0 +1,26 @@
+@import './dashboard.css';
+@import './column.css';
+@import './taskcard.css';
+@import './modal.css';
+@import './filter.css';
+
+:root {
+  --bg: #f3f4f6;
+  --card-bg: #ffffff;
+  --muted: #6b7280;
+  --primary: #3b82f6;
+  --accent: #4338ca;
+  --border: #e5e7eb;
+  --radius: 8px;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body, html, #root { height: 100%; margin: 0; }
+body { background: var(--bg); font-family: var(--font-sans); color: #111827; }
+
+.app-header { padding: 20px; }
+.title { margin: 0; font-size: 20px; }
+.subtitle { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+
+.app-main { padding: 20px; }
